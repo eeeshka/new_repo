@@ -1,12 +1,13 @@
 from datetime import datetime
 from typing import Any
-# class Notification:
-#
-#     def __init__(self, id: int, user_id: str, message: str, send_at: str) -> None:
-#         self.id: int = id
-#         self.user_id: str = user_id
-#         self.message: str = message
-#         self.send_at: str = send_at
+class Notification:
+
+     def __init__(self, id: int, user_id: str, message: str, send_at: str, priority: str) -> None:
+         self.id: int = id
+         self.user_id: str = user_id
+         self.message: str = message
+         self.send_at: str = send_at
+         self.priority: str = priority
 
 
 def send_notification(user_id: str, message: str) -> None:
